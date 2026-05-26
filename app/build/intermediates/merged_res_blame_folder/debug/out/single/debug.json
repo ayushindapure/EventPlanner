@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.eventplanner.app-merged_res-47:/layout_fragment_add_event.xml.flat",
+        "source": "com.example.eventplanner.app-main-49:/layout/fragment_add_event.xml"
+    },
+    {
+        "merged": "com.example.eventplanner.app-merged_res-47:/layout_fragment_event_list.xml.flat",
+        "source": "com.example.eventplanner.app-main-49:/layout/fragment_event_list.xml"
+    },
+    {
+        "merged": "com.example.eventplanner.app-merged_res-47:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.eventplanner.app-main-49:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.eventplanner.app-merged_res-47:/layout_item_event.xml.flat",
+        "source": "com.example.eventplanner.app-main-49:/layout/item_event.xml"
+    },
+    {
+        "merged": "com.example.eventplanner.app-merged_res-47:/drawable_badge_background.xml.flat",
+        "source": "com.example.eventplanner.app-main-49:/drawable/badge_background.xml"
+    },
+    {
+        "merged": "com.example.eventplanner.app-merged_res-47:/navigation_nav_graph.xml.flat",
+        "source": "com.example.eventplanner.app-main-49:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.example.eventplanner.app-merged_res-47:/layout_activity_main.xml.flat",
+        "source": "com.example.eventplanner.app-main-49:/layout/activity_main.xml"
+    }
+]
